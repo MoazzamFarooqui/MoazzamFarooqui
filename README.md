@@ -30,34 +30,36 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 
 ---
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=34&duration=1&pause=100000&color=2F80ED&width=500&height=55&repeat=false&lines=Tech+Stack" alt="Tech Stack" />
+# Tech Stack
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=24&duration=1&pause=100000&color=2F80ED&width=500&height=40&repeat=false&lines=Languages+and+Tools" alt="Languages and Tools" />
+## Languages and Tools
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,cs,powershell,md&perline=9" alt="Languages" height="64" />
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=24&duration=1&pause=100000&color=2F80ED&width=500&height=40&repeat=false&lines=Frontend" alt="Frontend" />
+## Frontend
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,unity&perline=9" alt="Frontend" height="64" />
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=24&duration=1&pause=100000&color=2F80ED&width=500&height=40&repeat=false&lines=Backend+%26+Databases" alt="Backend and Databases" />
+## Backend & Databases
 <p align="left">
   <img src="https://skillicons.dev/icons?i=fastapi,nodejs,nginx,mysql,mongodb&perline=9" alt="Backend" height="64" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle" height="64" />
   <img src="https://skillicons.dev/icons?i=redis" alt="Redis" height="64" />
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=24&duration=1&pause=100000&color=2F80ED&width=500&height=40&repeat=false&lines=AI+%2F+Data" alt="AI and Data" />
+## AI / Data
 <p align="left">
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&perline=9" alt="AI and Data" height="64" />
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=24&duration=1&pause=100000&color=2F80ED&width=500&height=40&repeat=false&lines=Cloud%2C+Dev+Tools+%26+Design" alt="Cloud, Dev Tools and Design" />
+## Cloud, Dev Tools & Design
 <p align="left">
   <img src="https://skillicons.dev/icons?i=gcp,docker,vercel,netlify,git,github,ai&perline=9" alt="Cloud and Tools" height="64" />
 </p>
+
+---
 
 # Statistical Data 
 
