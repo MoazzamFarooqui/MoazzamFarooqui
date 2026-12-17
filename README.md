@@ -68,22 +68,21 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 
 ---
 
-<h2 align="center">Connect with me</h2>
-
 <p align="center">
+  <b><font size="5">Connect with me</font></b>&nbsp;&nbsp;&nbsp;
   <a href="https://instagram.com/_moazzamfarooqui_" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="48" />
+    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="48" align="middle" />
   </a>
   <a href="https://www.linkedin.com/in/moazzamfarooqui" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48" />
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48" align="middle" />
   </a>
   <a href="https://leetcode.com/u/_moazzamfarooqui_/" target="_blank">
-    <img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" height="48" />
+    <img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" height="48" align="middle" />
   </a>
   <a href="mailto:moazzam12345678@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="48" />
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="48" align="middle" />
   </a>
   <a href="https://moazzamfarooqui.netlify.app" target="_blank">
-    <img src="https://skillicons.dev/icons?i=netlify" alt="Portfolio" height="48" />
+    <img src="https://skillicons.dev/icons?i=netlify" alt="Portfolio" height="48" align="middle" />
   </a>
 </p>
