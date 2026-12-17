@@ -17,7 +17,7 @@
   </tr>
 </table>
 
-# Tech Stack
+## Tech Stack
 
 ## Languages and Tools
 <p align="left">
@@ -48,13 +48,13 @@
 
 ---
 
-# Statistical Data
+## Statistical Data
 
 <p align="left">
   <img width="600" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoazzamFarooqui&layout=compact&langs_count=8&bg_color=0d1117&title_color=2f80ed&text_color=ffffff&border_color=ffffff&card_width=400" alt="Most Used Languages" />
 </p>
 
-# Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://instagram.com/_moazzamfarooqui_" target="_blank">
