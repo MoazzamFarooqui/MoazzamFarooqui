@@ -1,4 +1,4 @@
-# About Me:
+## About Me:
 
 <table>
   <tr>
@@ -15,6 +15,7 @@
       <img src="about.png" alt="Developer illustration" width="350" />
     </td>
   </tr>
+</table>
 
 # Tech Stack
 
