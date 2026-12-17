@@ -4,18 +4,10 @@ Hey, I'm Moazzam!
 		<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
 	</a>
 </h1>
+
 <p align="center">
 	<a href="https://github.com/MoazzamFarooqui">
-		<img src="https://komarev.com/ghpvc/?username=MoazzamFarooqui&label=Profile%20views&color=0e75b6&style=flat" alt="MoazzamFarooqui" />
-	</a>
-	<a href="https://github.com/MoazzamFarooqui">
-		<img src="https://img.shields.io/github/followers/MoazzamFarooqui?label=Followers" alt="MoazzamFarooqui" />
-	</a>
-</p>
-<br/>
-<p align="center">
-	<a href="https://github.com/MoazzamFarooqui">
-		<img src="https://readme-typing-svg.demolab.com?lines=AI+%26+ML+Developer;Full+Stack+Developer;ERP+%26+Accounting+Systems+Builder;Retail+Demand+Forecasting;From+8086+Assembly+to+AI&center=true&width=420&height=45">
+		<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=32&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&height=70&lines=Computer+Science+Student;Full+Stack+Developer;AI+%26+ML+Enthusiast" alt="Typing animation" />
 	</a>
 </p>
 
