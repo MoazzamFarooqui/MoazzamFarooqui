@@ -58,28 +58,28 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
   <img src="https://skillicons.dev/icons?i=gcp,docker,vercel,netlify,git,github,ai,lr&perline=9" alt="Cloud and Tools" />
 </p>
 
+# Statistical Data :-
+
+<p align="left">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoazzamFarooqui&layout=compact&langs_count=8&hide_border=false&bg_color=0d1117&title_color=2f80ed&text_color=ffffff&border_color=ffffff" alt="Most Used Languages" />
+</p>
 
 ## Find me
 
-  <!-- Clickable Contact Badges -->
+<p align="left">
   <a href="https://instagram.com/_moazzamfarooqui_" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="48" />
   </a>
-
   <a href="https://www.linkedin.com/in/moazzamfarooqui" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48" />
   </a>
-
   <a href="https://leetcode.com/u/_moazzamfarooqui_/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
+    <img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" height="48" />
   </a>
-
   <a href="mailto:moazzam12345678@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="48" />
   </a>
-
   <a href="https://moazzamfarooqui.netlify.app" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white&labelColor=000000" alt="Portfolio">
-</a>
-
-</div>
+    <img src="https://skillicons.dev/icons?i=netlify" alt="Portfolio" height="48" />
+  </a>
+</p>
