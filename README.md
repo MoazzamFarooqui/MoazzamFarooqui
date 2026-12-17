@@ -1,18 +1,21 @@
-<h1 align="center">
-Welcome to my profile
-</h1>
+# About Me:
 
-<p align="center">
-	<a href="https://github.com/MoazzamFarooqui">
-		<img src="https://komarev.com/ghpvc/?username=MoazzamFarooqui&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" height="70" />
-	</a>
-</p>
-
-<p align="center">
-	<a href="https://github.com/MoazzamFarooqui">
-		<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=32&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&height=70&lines=Computer+Science+Student;Full+Stack+Developer;AI+%26+ML+Enthusiast" alt="Typing animation" />
-	</a>
-</p>
+<table>
+  <tr>
+    <td width="60%" valign="middle">
+      <ul>
+        <li>Currently pursuing a Bachelor's at <b>NED University of Engineering & Technology</b>.</li>
+        <li>Full Stack Developer building AI-powered web apps with React and FastAPI.</li>
+        <li>Always interested in learning something new, currently advanced ML and system design.</li>
+        <li>Open to collaborating on open-source and ML projects.</li>
+        <li>You can reach me at: <a href="mailto:moazzam12345678@gmail.com">moazzam12345678@gmail.com</a></li>
+      </ul>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="YOUR_IMAGE_LINK_HERE" alt="Developer illustration" width="350" />
+    </td>
+  </tr>
+</table>
 
 # Tech Stack
 
