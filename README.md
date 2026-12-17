@@ -7,25 +7,15 @@ Hey, I'm Moazzam!
 
 <p align="center">
 	<a href="https://github.com/MoazzamFarooqui">
-		<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=32&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&height=70&lines=Computer+Science+Student;Full+Stack+Developer;AI+%26+ML+Enthusiast" alt="Typing animation" />
+		<img src="https://komarev.com/ghpvc/?username=MoazzamFarooqui&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" height="40" />
 	</a>
 </p>
 
-<hr>
-
-<pre>
-💻 I turn messy real-world business problems into software that actually handles them
-📚 Started with a retail billing system in 8086 Assembly, then moved on to AI platforms, a double-entry accounting ERP and a movie discovery engine covering 25,706 films
-🔭 Working on <b>RetailIQ</b>: demand forecasting, inventory optimization and explainable AI for retail
-⚙️ Also building <b>n8n-smart-assistant</b>: plain English in, validated n8n workflow out
-🌱 Learning advanced ML, system design and how to ship AI apps that survive production
-🌟 Main languages: Python, JavaScript
-🚩 Interested in explainable AI and full stack machine learning applications
-🤝 Could use a hand with scaling React + FastAPI + Redis/Celery apps, model explainability and deployment
-🤔 I'm open to collaborating on open-source tools, ML projects and automation that solve real business problems
-💬 Ask me about: Python, Streamlit, FastAPI, recommendation systems, ERP and accounting systems, n8n automation, 8086 Assembly (yes, really)
-</pre>
-<hr>
+<p align="center">
+	<a href="https://github.com/MoazzamFarooqui">
+		<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=32&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&height=70&lines=Computer+Science+Student;Full+Stack+Developer;AI+%26+ML+Enthusiast" alt="Typing animation" />
+	</a>
+</p>
 
 # Tech Stack
 
