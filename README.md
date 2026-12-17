@@ -30,41 +30,45 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 
 ---
 
-**Languages and Tools**
+## Languages and Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,cs,powershell,md&perline=9" alt="Languages" />
 </p>
 
-**Frontend**
+## Frontend
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,unity&perline=9" alt="Frontend" />
 </p>
 
-**Backend & Databases**
+## Backend & Databases
 <p align="left">
   <img src="https://skillicons.dev/icons?i=fastapi,nodejs,nginx,mysql,mongodb" alt="Backend" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle" height="48" />
   <img src="https://skillicons.dev/icons?i=redis" alt="Redis" />
 </p>
 
-**AI / Data**
+## AI / Data
 <p align="left">
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy&perline=9" alt="AI and Data" />
 </p>
 
-**Cloud, Dev Tools & Design**
+## Cloud, Dev Tools & Design
 <p align="left">
   <img src="https://skillicons.dev/icons?i=gcp,docker,vercel,netlify,git,github,ai,lr&perline=9" alt="Cloud and Tools" />
 </p>
 
-# Statistical Data :-
+---
+
+## Statistical Data 
 
 <p align="left">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoazzamFarooqui&layout=compact&langs_count=8&hide_border=false&bg_color=0d1117&title_color=2f80ed&text_color=ffffff&border_color=ffffff" alt="Most Used Languages" />
 </p>
 
-## Find me
+---
+
+## Connect with me
 
 <p align="left">
   <a href="https://instagram.com/_moazzamfarooqui_" target="_blank">
