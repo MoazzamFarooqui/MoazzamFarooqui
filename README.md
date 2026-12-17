@@ -30,34 +30,33 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 
 ---
 
-# Tech Stack
+<h3>Tech Stack</h3>
 
-# Languages and Tools
-
+<b>Languages and Tools</b>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,cs,powershell,md&perline=9" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,cs,powershell,md&perline=9" alt="Languages" height="64" />
 </p>
 
-# Frontend
+<b>Frontend</b>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,unity&perline=9" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,unity&perline=9" alt="Frontend" height="64" />
 </p>
 
-# Backend & Databases
+<b>Backend & Databases</b>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,nginx,mysql,mongodb" alt="Backend" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle" height="48" />
-  <img src="https://skillicons.dev/icons?i=redis" alt="Redis" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,nginx,mysql,mongodb&perline=9" alt="Backend" height="64" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle" height="64" />
+  <img src="https://skillicons.dev/icons?i=redis" alt="Redis" height="64" />
 </p>
 
-# AI / Data
+<b>AI / Data</b>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy&perline=9" alt="AI and Data" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&perline=9" alt="AI and Data" height="64" />
 </p>
 
-# Cloud, Dev Tools & Design
+<b>Cloud, Dev Tools & Design</b>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=gcp,docker,vercel,netlify,git,github,ai,lr&perline=9" alt="Cloud and Tools" />
+  <img src="https://skillicons.dev/icons?i=gcp,docker,vercel,netlify,git,github,ai&perline=9" alt="Cloud and Tools" height="64" />
 </p>
 
 ---
