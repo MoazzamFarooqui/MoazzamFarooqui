@@ -32,8 +32,6 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 
 # Tech Stack
 
----
-
 # Languages and Tools
 
 <p align="left">
