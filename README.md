@@ -30,35 +30,34 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 
 ---
 
-<h3>Tech Stack</h3>
+<h2>Tech Stack</h2>
 
-<b>Languages and Tools</b>
+<h3>Languages and Tools</h3>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,cs,powershell,md&perline=9" alt="Languages" height="64" />
 </p>
 
-<b>Frontend</b>
+<h3>Frontend</h3>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter,unity&perline=9" alt="Frontend" height="64" />
 </p>
 
-<b>Backend & Databases</b>
+<h3>Backend & Databases</h3>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=fastapi,nodejs,nginx,mysql,mongodb&perline=9" alt="Backend" height="64" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle" height="64" />
   <img src="https://skillicons.dev/icons?i=redis" alt="Redis" height="64" />
 </p>
 
-<b>AI / Data</b>
+<h3>AI / Data</h3>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&perline=9" alt="AI and Data" height="64" />
 </p>
 
-<b>Cloud, Dev Tools & Design</b>
+<h3>Cloud, Dev Tools & Design</h3>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=gcp,docker,vercel,netlify,git,github,ai&perline=9" alt="Cloud and Tools" height="64" />
 </p>
-
 ---
 
 # Statistical Data 
