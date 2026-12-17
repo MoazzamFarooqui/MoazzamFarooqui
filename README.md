@@ -68,9 +68,9 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 
 ---
 
-## Connect with me
+<h2 align="center">Connect with me</h2>
 
-<p align="left">
+<p align="center">
   <a href="https://instagram.com/_moazzamfarooqui_" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="48" />
   </a>
