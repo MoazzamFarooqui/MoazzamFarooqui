@@ -58,7 +58,6 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 <p align="left">
   <img src="https://skillicons.dev/icons?i=gcp,docker,vercel,netlify,git,github,ai&perline=9" alt="Cloud and Tools" height="64" />
 </p>
----
 
 # Statistical Data 
 
