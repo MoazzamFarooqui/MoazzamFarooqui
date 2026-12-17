@@ -1,34 +1,39 @@
-# Hey, I'm Moazzam 👋
+<h1 align="center">
+Hey, I'm Moazzam!
+	<a href="https://github.com/MoazzamFarooqui" target="_self">
+		<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
+	</a>
+</h1>
+<p align="center">
+	<a href="https://github.com/MoazzamFarooqui">
+		<img src="https://komarev.com/ghpvc/?username=MoazzamFarooqui&label=Profile%20views&color=0e75b6&style=flat" alt="MoazzamFarooqui" />
+	</a>
+	<a href="https://github.com/MoazzamFarooqui">
+		<img src="https://img.shields.io/github/followers/MoazzamFarooqui?label=Followers" alt="MoazzamFarooqui" />
+	</a>
+</p>
+<br/>
+<p align="center">
+	<a href="https://github.com/MoazzamFarooqui">
+		<img src="https://readme-typing-svg.demolab.com?lines=AI+%26+ML+Developer;Full+Stack+Developer;ERP+%26+Accounting+Systems+Builder;Retail+Demand+Forecasting;From+8086+Assembly+to+AI&center=true&width=420&height=45">
+	</a>
+</p>
 
-I started out writing a retail billing system in **8086 Assembly**. Since then I've moved on to AI platforms, a double-entry accounting ERP, and a movie discovery engine covering 25,706 films. Same obsession the whole way: take messy real-world business problems and make software that actually handles them.
+<hr>
 
----
-
-# What I'm building right now
-
-**[RetailIQ](https://github.com/MoazzamFarooqui)**
-Demand forecasting, inventory optimization and explainable AI for retail. The goal is that a store owner can see *why* the model predicts what it does, not just get a number.
-
-**[n8n-smart-assistant](https://github.com/MoazzamFarooqui)**
-Type what you want in plain English, get a validated n8n workflow that's already deployed.
-
-# What I'm learning
-
-Advanced ML, system design, and how to ship AI apps that survive production. LeetCode on the side to keep my problem-solving sharp.
-
-# Where I could use a hand
-
-- Scaling full-stack AI apps (React + FastAPI + Redis/Celery)
-- Making models more explainable
-- Getting projects properly deployed
-
-If you're working on open-source tools, ML projects or automation that solves a real business problem, I'd love to team up.
-
-# Ask me about
-
-Python · Streamlit · FastAPI · recommendation systems · ERP & accounting systems · n8n automation · 8086 Assembly (yes, really)
-
----
+<pre>
+💻 I turn messy real-world business problems into software that actually handles them
+📚 Started with a retail billing system in 8086 Assembly, then moved on to AI platforms, a double-entry accounting ERP and a movie discovery engine covering 25,706 films
+🔭 Working on <b>RetailIQ</b>: demand forecasting, inventory optimization and explainable AI for retail
+⚙️ Also building <b>n8n-smart-assistant</b>: plain English in, validated n8n workflow out
+🌱 Learning advanced ML, system design and how to ship AI apps that survive production
+🌟 Main languages: Python, JavaScript
+🚩 Interested in explainable AI and full stack machine learning applications
+🤝 Could use a hand with scaling React + FastAPI + Redis/Celery apps, model explainability and deployment
+🤔 I'm open to collaborating on open-source tools, ML projects and automation that solve real business problems
+💬 Ask me about: Python, Streamlit, FastAPI, recommendation systems, ERP and accounting systems, n8n automation, 8086 Assembly (yes, really)
+</pre>
+<hr>
 
 # Tech Stack
 
