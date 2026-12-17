@@ -30,7 +30,7 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 
 ---
 
-# Languages and Tools
+**Languages and Tools**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,cs,powershell,md&perline=9" alt="Languages" />
@@ -43,8 +43,11 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 
 **Backend & Databases**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,nginx,mysql,mongodb,oracle,redis&perline=9" alt="Backend and Databases" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,nginx,mysql,mongodb" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=oracle&theme=light" alt="Oracle" />
+  <img src="https://skillicons.dev/icons?i=redis" alt="Redis" />
 </p>
+
 
 **AI / Data**
 <p align="left">
