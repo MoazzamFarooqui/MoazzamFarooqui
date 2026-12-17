@@ -2,8 +2,6 @@
 Welcome to my profile
 </h1>
 
-<h3 align="center">Moazzam Farooqui</h3>
-
 <p align="center">
 	<a href="https://github.com/MoazzamFarooqui">
 		<img src="https://komarev.com/ghpvc/?username=MoazzamFarooqui&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" height="70" />
