@@ -4,15 +4,15 @@
   <tr>
     <td width="60%" valign="middle">
       <ul>
-        <li>Currently pursuing a Bachelor's at <b>NED University of Engineering & Technology</b>.</li>
-        <li>Full Stack Developer building AI-powered web apps with React and FastAPI.</li>
-        <li>Always interested in learning something new, currently advanced ML and system design.</li>
-        <li>Open to collaborating on open-source and ML projects.</li>
-        <li>You can reach me at: <a href="mailto:moazzam12345678@gmail.com">moazzam12345678@gmail.com</a></li>
+        <li><b>Currently pursuing a Bachelor's at NED University of Engineering & Technology.</b></li>
+        <li><b>Full Stack Developer building AI-powered web apps with React and FastAPI.</b></li>
+        <li><b>Always interested in learning something new, currently advanced ML and system design.</b></li>
+        <li><b>Open to collaborating on open-source and ML projects.</b></li>
+        <li><b>You can reach me at: <a href="mailto:moazzam12345678@gmail.com">moazzam12345678@gmail.com</a></b></li>
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="YOUR_IMAGE_LINK_HERE" alt="Developer illustration" width="350" />
+      <img src="about.png" alt="Developer illustration" width="350" />
     </td>
   </tr>
 </table>
