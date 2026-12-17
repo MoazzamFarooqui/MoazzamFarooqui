@@ -44,10 +44,9 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 **Backend & Databases**
 <p align="left">
   <img src="https://skillicons.dev/icons?i=fastapi,nodejs,nginx,mysql,mongodb" alt="Backend" />
-  <img src="https://skillicons.dev/icons?i=oracle&theme=light" alt="Oracle" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle" height="48" />
   <img src="https://skillicons.dev/icons?i=redis" alt="Redis" />
 </p>
-
 
 **AI / Data**
 <p align="left">
