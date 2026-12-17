@@ -1,13 +1,12 @@
 <h1 align="center">
-Hey, I'm Moazzam!
-	<a href="https://github.com/MoazzamFarooqui" target="_self">
-		<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
-	</a>
+Welcome to my profile
 </h1>
+
+<h3 align="center">Moazzam Farooqui</h3>
 
 <p align="center">
 	<a href="https://github.com/MoazzamFarooqui">
-		<img src="https://komarev.com/ghpvc/?username=MoazzamFarooqui&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" height="40" />
+		<img src="https://komarev.com/ghpvc/?username=MoazzamFarooqui&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" height="70" />
 	</a>
 </p>
 
