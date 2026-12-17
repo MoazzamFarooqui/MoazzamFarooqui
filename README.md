@@ -4,7 +4,7 @@ I started out writing a retail billing system in **8086 Assembly**. Since then I
 
 ---
 
-## 🔭 What I'm building right now
+## What I'm building right now
 
 **[RetailIQ](https://github.com/MoazzamFarooqui)**
 Demand forecasting, inventory optimization and explainable AI for retail. The goal is that a store owner can see *why* the model predicts what it does, not just get a number.
@@ -12,11 +12,11 @@ Demand forecasting, inventory optimization and explainable AI for retail. The go
 **[n8n-smart-assistant](https://github.com/MoazzamFarooqui)**
 Type what you want in plain English, get a validated n8n workflow that's already deployed.
 
-## 🌱 What I'm learning
+## What I'm learning
 
 Advanced ML, system design, and how to ship AI apps that survive production. LeetCode on the side to keep my problem-solving sharp.
 
-## 🤝 Where I could use a hand
+## Where I could use a hand
 
 - Scaling full-stack AI apps (React + FastAPI + Redis/Celery)
 - Making models more explainable
@@ -24,13 +24,13 @@ Advanced ML, system design, and how to ship AI apps that survive production. Lee
 
 If you're working on open-source tools, ML projects or automation that solves a real business problem, I'd love to team up.
 
-## 💬 Ask me about
+## Ask me about
 
 Python · Streamlit · FastAPI · recommendation systems · ERP & accounting systems · n8n automation · 8086 Assembly (yes, really)
 
 ---
 
-# 💻 Tech Stack
+# Tech Stack
 
 ### Programming Languages
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
@@ -68,7 +68,7 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 ---
 
 
-## 🌐 Find me
+## Find me
 
   <!-- Clickable Contact Badges -->
   <a href="https://instagram.com/_moazzamfarooqui_" target="_blank">
