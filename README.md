@@ -67,19 +67,9 @@ Python · Streamlit · FastAPI · recommendation systems · ERP & accounting sys
 
 ---
 
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=MoazzamFarooqui&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![](https://streak-stats.demolab.com/?user=MoazzamFarooqui&theme=dark&hide_border=false)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=MoazzamFarooqui&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
 
 ## 🌐 Find me
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_moazzamfarooqui_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-SLUG) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:moazzam12345678@gmail.com)
-
-[![](https://komarev.com/ghpvc/?username=MoazzamFarooqui&icon=0&color=0)](https://visitcount.itsvg.in)
   <!-- Clickable Contact Badges -->
   <a href="https://instagram.com/_moazzamfarooqui_" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
