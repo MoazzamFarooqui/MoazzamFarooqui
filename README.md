@@ -69,7 +69,7 @@
   <a href="mailto:moazzam12345678@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="48" align="middle" />
   </a>
-  <a href="https://moazzamfarooqui.netlify.app" target="_blank">
-    <img src="https://skillicons.dev/icons?i=netlify" alt="Portfolio" height="48" align="middle" />
+  <a href="https://moazzamfarooqui.vercel.app" target="_blank">
+    <img src="https://api.iconify.design/mdi/briefcase-account.svg?color=%232f80ed" alt="Portfolio" title="Portfolio" height="48" align="middle" />
   </a>
 </p>
