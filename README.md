@@ -70,6 +70,6 @@
     <img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="48" align="middle" />
   </a>
   <a href="https://moazzamfarooqui.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-2f80ed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" height="48" align="middle" />
+    <img src="https://skillicons.dev/icons?i=vercel" alt="Portfolio" height="48" align="middle" />
   </a>
 </p>
