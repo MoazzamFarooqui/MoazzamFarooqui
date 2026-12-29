@@ -51,7 +51,7 @@
 ## Statistical Data
 
 <p align="left">
-  <img width="600" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoazzamFarooqui&layout=compact&langs_count=8&bg_color=0d1117&title_color=2f80ed&text_color=ffffff&border_color=ffffff&card_width=400" alt="Most Used Languages" />
+  <img width="600" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MoazzamFarooqui&layout=compact&langs_count=8&bg_color=0d1117&title_color=2f80ed&text_color=ffffff&border_color=ffffff&card_width=400" alt="Most Used Languages" />
 </p>
 
 ## Connect With Me
