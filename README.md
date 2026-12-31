@@ -4,7 +4,7 @@
   <tr>
     <td width="60%" valign="middle">
       <ul>
-        <li><b>Currently pursuing a Bachelor's at NED University of Engineering & Technology.</b></li>
+        <li><b>Currently pursuing Bachelor's at NED University of Engineering & Technology.</b></li>
         <li><b>Full Stack Developer building AI-powered web apps with React and FastAPI.</b></li>
         <li><b>Always interested in learning something new, currently advanced ML and system design.</b></li>
         <li><b>Open to collaborating on open-source and ML projects.</b></li>
